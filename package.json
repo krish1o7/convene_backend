@@ -1,0 +1,26 @@
+{
+  "name": "convene-backend",
+  "version": "0.1.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node --watch server.js",
+    "seed": "node seed.js",
+    "seed:demo": "node seed-chi.js && node seed-extras.js && node seed-batch7.js && node seed-batch8.js && node seed-batch9.js && node seed-batch10.js && node seed-batch11.js && node seed-batch12.js && node seed-batch13.js && node seed-batch14.js && node seed-batch15.js && node seed-batch16.js && node seed-batch17.js && node seed-batch18.js && node seed-batch19.js && node seed-batch20.js && node seed-batch21.js && node seed-batch22.js && node seed-batch23.js && node seed-batch24.js && node seed-batch25.js && node seed-batch26.js && node seed-batch27.js && node seed-batch28.js",
+    "test": "NODE_ENV=test vitest run"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.6.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "supertest": "^6.3.4",
+    "vitest": "^1.6.0"
+  }
+}
